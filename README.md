@@ -40,3 +40,10 @@ Routine cleaning is most helpful when its scope matches the observed problem. A 
 Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
 
 تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
+
+
+## Related published educational content | مواد توعوية منشورة ذات صلة
+
+- [YouTube — تنظيف بالوعة المطبخ: ماذا يحدث عند تراكم الرواسب؟](https://www.youtube.com/watch?v=nYzrLq9uxGs)
+- [YouTube — رواسب حول البالوعة الأرضية: متى يحتاج المصرف إلى معاينة؟](https://www.youtube.com/watch?v=aTWXEGlB2XI)
+- [Reddit — تنظيف البالوعات](https://www.reddit.com/r/u_maribsanitation1/comments/1yudkmz/)
