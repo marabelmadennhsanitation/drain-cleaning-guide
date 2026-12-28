@@ -47,3 +47,17 @@ Service visits are arranged subject to scope, access, availability and local req
 - [YouTube — تنظيف بالوعة المطبخ: ماذا يحدث عند تراكم الرواسب؟](https://www.youtube.com/watch?v=nYzrLq9uxGs)
 - [YouTube — رواسب حول البالوعة الأرضية: متى يحتاج المصرف إلى معاينة؟](https://www.youtube.com/watch?v=aTWXEGlB2XI)
 - [Reddit — تنظيف البالوعات](https://www.reddit.com/r/u_maribsanitation1/comments/1yudkmz/)
+
+- [Tumblr — تنظيف المصارف في عجمان](https://www.tumblr.com/marabelmadennh/837103733682929665)
+
+## مكتبة الدليل | Guide library
+
+[واجهة الدليل التعليمية](https://marabelmadennhsanitation.github.io/drain-cleaning-guide/)
+
+- [الحالات الفرعية وطريقة اختيار التنظيف](SUBSERVICES.md)
+- [18 مقالًا داعمًا ومراجع إنجليزية ومواد منشورة](SUPPORT-ARTICLES.md)
+- [دليل الإمارات السبع و32 صفحة أحياء متخصصة](AREA-DIRECTORY.md)
+
+![صورة توضيحية لفني يفحص مصرفًا خارجيًا في ساحة قبل التنظيف](https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-yard-drain-cleaning.webp?w=800)
+
+الصورة للتوضيح من [صفحة تنظيف المصارف في الشارقة](https://maribsanitation.wordpress.com/sharjah-drain-cleaning/)؛ لا تمثل توثيقًا لعمل ميداني.
