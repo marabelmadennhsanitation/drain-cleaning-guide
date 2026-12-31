@@ -61,3 +61,11 @@ Service visits are arranged subject to scope, access, availability and local req
 ![صورة توضيحية لفني يفحص مصرفًا خارجيًا في ساحة قبل التنظيف](https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-yard-drain-cleaning.webp?w=800)
 
 الصورة للتوضيح من [صفحة تنظيف المصارف في الشارقة](https://maribsanitation.wordpress.com/sharjah-drain-cleaning/)؛ لا تمثل توثيقًا لعمل ميداني.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [TikTok — تنظيف بالوعات المجاري في الشارقة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724804412195081492)
+- [X — تنظيف بالوعات المجاري في دبي](https://x.com/i/status/2138501410182357489)
